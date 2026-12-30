@@ -2,7 +2,7 @@
   "name": "@techlocal/feedback-core",
   "version": "0.1.1",
   "description": "Versioned feedback contracts, submission policies and application adapter interfaces",
-  "repository": {"type": "git", "url": "git+https://github.com/techlocal-accounts/feedback-kit.git", "directory": "packages/feedback-core"},
+  "repository": {"type": "git", "url": "git+https://github.com/tech-local/feedback-kit.git", "directory": "packages/feedback-core"},
   "license": "MIT",
   "type": "module",
   "files": ["dist", "README.md", "LICENSE"],

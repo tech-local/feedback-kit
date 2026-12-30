@@ -50,7 +50,7 @@ The versions above passed registry integrity, anonymous install, entry-point and
 
 ### Existing GitHub Packages consumers
 
-The existing `@techlocal-accounts/feedback-*` packages and versions are retained. GitHub requires an access token even to install public npm packages ([registry documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)). Existing GitHub consumers can keep their package names, imports and registry mapping:
+The source repository moved to `tech-local/feedback-kit`. Existing GitHub Packages keep their original `@techlocal-accounts/feedback-*` names and versions. GitHub requires an access token even to install public npm packages ([registry documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)). Existing GitHub consumers can keep their package names, imports and registry mapping:
 
 ```ini
 @techlocal-accounts:registry=https://npm.pkg.github.com
@@ -107,8 +107,8 @@ job 89 succeeded and its canonical live release matches source `633b01e3`. Its a
 builds remain off; subsequent fixes still need the explicit release gate. Stennar's native
 release policy is unchanged. Local workers pause while the Mac is asleep or signed out.
 
-App receipts: [Stennar](https://github.com/techlocal-accounts/stennar/blob/main/docs/feedback-runner-activation-2026-10-15.json)
-and [PracticeDay](https://github.com/techlocal-accounts/practiceday/blob/main/docs/feedback-runner-activation-2026-10-15.json).
+App receipts: [Stennar](https://github.com/tech-local/stennar/blob/main/docs/feedback-runner-activation-2026-10-15.json)
+and [PracticeDay](https://github.com/tech-local/practiceday/blob/main/docs/feedback-runner-activation-2026-10-15.json).
 Both queues had no eligible production bugs during activation. These receipts prove active
 configuration, scheduled polling and validation readiness; they do not claim a new automatic
 production report-to-fix journey. Suggestions and protected/clinical changes retain owner review.
