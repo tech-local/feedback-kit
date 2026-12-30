@@ -2,7 +2,7 @@
   "name": "@techlocal/feedback-web",
   "version": "0.1.1",
   "description": "Headless web feedback capture with privacy masking and bounded image compression",
-  "repository": {"type": "git", "url": "git+https://github.com/techlocal-accounts/feedback-kit.git", "directory": "packages/feedback-web"},
+  "repository": {"type": "git", "url": "git+https://github.com/tech-local/feedback-kit.git", "directory": "packages/feedback-web"},
   "license": "MIT",
   "type": "module",
   "files": ["dist", "README.md", "LICENSE"],

@@ -1,6 +1,6 @@
 # Package release
 
-Project-owned code is MIT licensed. Public npm distribution uses the verified `@techlocal` organization scope; the repository remains `techlocal-accounts/feedback-kit`. Dependencies remain separately licensed. Packages ship compiled project code and do not bundle dependency source.
+Project-owned code is MIT licensed. Public npm distribution uses the verified `@techlocal` organization scope. The source repository is `tech-local/feedback-kit`. Dependencies remain separately licensed. Packages ship compiled project code and do not bundle dependency source.
 
 ## Verified npm release — 15 October 2026
 
@@ -49,7 +49,7 @@ npm publish /absolute/path/to/release-tarballs/techlocal-feedback-runner-0.2.1.t
 
 Do not publish the private workspace root. Published versions are immutable. Before retrying a partial release, inspect each registry version and compare its integrity with the reviewed tarball; skip an existing identical version and stop on a mismatch. Never delete or overwrite a version to make a retry succeed. Revoke temporary publishing credentials after release completion.
 
-The [legacy GitHub workflow](../.github/workflows/publish-packages.yml) is restricted to `codex/feedback-public-release` at source commit `8d5f9d26be181c4b9b7c00b4055bc193eb91d39e`. It retains the previous registry distribution. It does not publish the new npm scope. Do not push npm release source to that legacy branch or repurpose its repository token.
+The [legacy GitHub workflow](../.github/workflows/publish-packages.yml) is restricted to `codex/feedback-public-release` at source commit `8d5f9d26be181c4b9b7c00b4055bc193eb91d39e`. The existing GitHub Packages stay under the original personal account. The transferred repository no longer inherits publishing access to that account. Use the public npm release process for future versions. Do not push npm release source to that legacy branch or repurpose its repository token.
 
 ## Anonymous install verification
 
